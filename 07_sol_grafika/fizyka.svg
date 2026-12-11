@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400">
+    <!-- Czerwony okrąg -->
+    <circle cx="200" cy="200" r="150" fill="red" />
+
+    <!-- Niebieski kwadrat wewnątrz okręgu -->
+    <rect x="125" y="125" width="150" height="150" fill="blue" />
+
+    <!-- Napis na środku -->
+    <text x="200" y="200"
+          font-size="32"
+          fill="white"
+          text-anchor="middle"
+          dominant-baseline="middle">
+        Fizyka
+    </text>
+</svg>
