@@ -1,0 +1,98 @@
+    1  history
+    2  pwd
+    3  ls
+    4  mkdir -p lista_bash
+    5  cd lista_bash
+    6  pwd
+    7  cd ..
+    8  pwd
+    9  cd lista_bash/
+   10  pwd
+   11  mkdir -p dane
+   12  ls
+   13  pwd
+   14  cd..
+   15  cd ..
+   16  pwd
+   17  cd lista_bash/
+   18  pwd
+   19  touch notatka.tsxt
+   20  echo "Eksperyment fizyczny" > notatka.txt
+   21  cat notatka.t
+   22  cat notatka.txt
+   23  rm notatka.tsxt
+   24  pwd
+   25  ls
+   26  cat notatka.txt 
+   27  echo "Pomiar numer 1" >> notatka.txt
+   28  echo "Temperatura: 20 C" >> notatka.txt
+   29  cat notatka.txt 
+   30  echo "Pomiar numer 2" >> notatka.txt 
+   31  echo "Temperatura 27 C" >> notatka.txt 
+   32  cat notatka.txt 
+   33  cp notatka.txt dane/kopia.txt
+   34  mv dane/kopia.txt dane/eksperyment.txt
+   35  ls -l dane
+   36  cat dane/eksperyment.txt
+   37  ls dane/*.txt
+   38  ls
+   39  cd dane/
+   40  ls
+   41  ls dane?*.txt
+   42  ls dane?*.txt
+   43  ls dane/*.txt
+   44  ls
+   45  pwd
+   46  cd ..
+   47  pwd
+   48  ls dane/*.txt
+   49  cd ..
+   50  pwd
+   51  cd lista_bash/
+   52  pwd
+   53  echo 20 > droga.txt
+   54  echo 5 > czas.txt
+   55  cat droga.txt 
+   56  cat czas.txt 
+   57  d=$(cat droga.txt)
+   58  t=$(cat czas.txt)
+   59  echo $d
+   60  echo $t
+   61  v=$((d / t))
+   62  echo "Predkosc: $v m/s"
+   63  pwd
+   64  echo "Start"; sleep 2; echo "Czekaj"; sleep 2; echo "Pobudka"
+   65  echo "Start"; sleep 2; echo "Czekaj"; sleep 2; echo "Pobudka"
+   66  nano eksperyment.sh
+   67  #!/usr/bin/env bash
+   68  echo "Rozpoczynam eksperyment"
+   69  sleep 2
+   70  echo "Trwa pomiar"
+   71  sleep 2
+   72  bash eksperyment.sh
+   73  chmod u+x eksperyment.sh
+   74  ./eksperyment.sh
+   75  nano eksperyment.sh 
+   76  ./eksperyment.sh 
+   77  pwd
+   78  for i in 1 2 3; do  echo "Pomiar $i"; done
+   79  pwd
+   80  ls
+   81  mkdir -p pomiary
+   82  for i in {01..99} 100; do  touch "pomiary/$i.txt"; done
+   83  ls pomiary
+   84  ls -1 | wc -1
+   85  ls -1 | wc -1
+   86  ls -1 pomiary | wc -l
+   87  nano parzyste.sh
+   88  chmod u+x parzyste.sh
+   89  ./parzyste.sh
+   90  cat parzyste.txt
+   91  nano rakieta.sh
+   92  chmod u+x rakieta.sh
+   93  ./rakieta.sh 
+   94  pwd
+   95  nano dane.sh
+   96  chmod u+x dane.sh
+   97  ./dane.sh
+   98  history > historia.txt
